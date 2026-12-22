@@ -1,0 +1,12 @@
+{
+  "name": "tmw-ukrainian-skills",
+  "description": "Скіли для грамотної української мови",
+  "owner": { "name": "TMW-1827" },
+  "plugins": [
+    {
+      "name": "ukrainian-language",
+      "source": "./plugins/ukrainian-language",
+      "description": "Виправляє українські тексти й допомагає Claude писати грамотною українською"
+    }
+  ]
+}

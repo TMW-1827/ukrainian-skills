@@ -1,0 +1,10 @@
+{
+  "name": "ukrainian-language",
+  "displayName": "Грамотна українська",
+  "version": "1.0.0",
+  "description": "Виправляє українські тексти й допомагає Claude писати грамотною українською за чинним Правописом",
+  "author": { "name": "TMW-1827" },
+  "homepage": "https://github.com/TMW-1827/ukrainian-skills",
+  "repository": "https://github.com/TMW-1827/ukrainian-skills",
+  "license": "MIT"
+}
