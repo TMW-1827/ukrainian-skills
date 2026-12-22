@@ -34,7 +34,27 @@ claude plugin install ukrainian-language@tmw-ukrainian-skills
 | `Т:` або `Текст:` | ШІ виправить усе, що далі |
 | `П:` або `Питання:` | ШІ відповість на запитання |
 
-Без мітки ШІ сам визначить, що йому надіслали. Скіл виправлення вважає текстом на правку все, крім запитань про мову та звернень до самого ШІ.
+Без мітки ШІ сам визначить, що йому надіслали: на запитання відповість, а готовий текст (лист, допис, оголошення) виправить.
+
+**Приклади**
+
+- `Т: Прийміть участь у нашому міроприємстві на протязі тижня`
+- `Перевір цей лист: ...`
+- `Як правильно відмінити прізвище Мельник?`
+
+## Дані та приватність
+
+Скіли складаються лише з текстових інструкцій. Вони не запускають програм, нікуди не надсилають даних і нічого не зберігають. Ваш текст обробляє тільки той ШІ, яким ви користуєтеся.
+
+## Якщо щось не працює
+
+- Скіл не спрацював: почніть повідомлення з `Т:` або попросіть «виправ цей текст за правописом».
+- ШІ виправив запитання замість відповіді: почніть його з `П:`.
+- Знайшли помилку: напишіть про неї в [Issues](https://github.com/TMW-1827/ukrainian-skills/issues).
+
+## In English
+
+This plugin contains two text-only skills for Ukrainian. **ukrainian-spellcheck** corrects Ukrainian text the user submits (spelling, punctuation, grammar, calques from Russian) and explains the main changes. **ukrainian-writing** guides Claude's own Ukrainian writing. Both follow the official Ukrainian orthography (2019 edition). The plugin runs no code, connects to no servers, and collects or stores no data. It is an independent project, not affiliated with any government body or with Anthropic.
 
 ## Ліцензія
 
