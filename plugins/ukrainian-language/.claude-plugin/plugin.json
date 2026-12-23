@@ -1,7 +1,7 @@
 {
   "name": "ukrainian-language",
   "displayName": "Грамотна українська",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Виправляє українські тексти й допомагає Claude писати грамотною українською. Corrects Ukrainian text and guides Claude's own Ukrainian writing by the official orthography.",
   "author": {
     "name": "TMW-1827"
