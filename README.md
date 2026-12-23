@@ -2,7 +2,7 @@
 
 Два безкоштовні скіли за чинним «Українським правописом» (редакція 2019 року, офіційне видання 2026 року):
 
-- **ukrainian-spellcheck** виправляє текст, який ви надіслали, і коротко пояснює головні правки.
+- **ukrainian-spellcheck** виправляє текст із міткою «Т:» і коротко пояснює головні правки.
 - **ukrainian-writing** допомагає Claude самому писати без помилок і кальок.
 
 Це неофіційний проєкт. Важливі тексти перечитуйте самостійно.
@@ -29,18 +29,14 @@ claude plugin install ukrainian-language@tmw-ukrainian-skills
 
 ## Як користуватися
 
-| Що написати на початку | Що станеться |
-|---|---|
-| `Т:` або `Текст:` | ШІ виправить усе, що далі |
-| `П:` або `Питання:` | ШІ відповість на запитання |
+Щоб виправити текст, почніть повідомлення з мітки **Т:** і вставте текст після неї. Літера може бути українською або латинською, великою чи малою.
 
-Без мітки ШІ сам визначить, що йому надіслали: на запитання відповість, а готовий текст (лист, допис, оголошення) виправить.
+Усе без цієї мітки ШІ вважає звичайним запитанням або завданням: відповідає на нього й помилок не виправляє.
 
 **Приклади**
 
-- `Т: Прийміть участь у нашому міроприємстві на протязі тижня`
-- `Перевір цей лист: ...`
-- `Як правильно відмінити прізвище Мельник?`
+- `Т: Прийміть участь у нашому міроприємстві на протязі тижня`: ШІ виправить текст.
+- `Як правильно відмінити прізвище Мельник?`: ШІ відповість на запитання.
 
 ## Дані та приватність
 
@@ -48,13 +44,12 @@ claude plugin install ukrainian-language@tmw-ukrainian-skills
 
 ## Якщо щось не працює
 
-- Скіл не спрацював: почніть повідомлення з `Т:` або попросіть «виправ цей текст за правописом».
-- ШІ виправив запитання замість відповіді: почніть його з `П:`.
+- Скіл не спрацював: перевірте, чи повідомлення починається саме з мітки «Т:» із двокрапкою.
 - Знайшли помилку: напишіть про неї в [Issues](https://github.com/TMW-1827/ukrainian-skills/issues).
 
 ## In English
 
-This plugin contains two text-only skills for Ukrainian. **ukrainian-spellcheck** corrects Ukrainian text the user submits (spelling, punctuation, grammar, calques from Russian) and explains the main changes. **ukrainian-writing** guides Claude's own Ukrainian writing. Both follow the official Ukrainian orthography (2019 edition). The plugin runs no code, connects to no servers, and collects or stores no data. It is an independent project, not affiliated with any government body or with Anthropic.
+This plugin contains two text-only skills for Ukrainian. **ukrainian-spellcheck** corrects Ukrainian text when the message starts with the label “Т:” in Cyrillic or Latin script, fixing spelling, punctuation, grammar and calques from Russian, and explains the main changes. **ukrainian-writing** guides Claude's own Ukrainian writing. Both follow the official Ukrainian orthography (2019 edition). The plugin runs no code, connects to no servers, and collects or stores no data. It is an independent project, not affiliated with any government body or with Anthropic.
 
 ## Ліцензія
 
